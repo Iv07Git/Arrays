@@ -33,7 +33,7 @@ public class Main {
         }
         System.out.println();
         System.out.println("Задача 3");
-        int[] weight3 = new int[12];
+        int[] weight3 = new int[3];
         weight3[0] = 1;
         weight3[1] = 2;
         weight3[2] = 3;
